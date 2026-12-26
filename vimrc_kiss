@@ -1,0 +1,25 @@
+" KISS vimrc: the essentials, no plugins (Vim 7+)
+
+set encoding=utf-8
+set fileencoding=utf-8
+syntax enable
+filetype plugin indent on
+
+set number relativenumber
+set cursorline showmatch
+set ruler laststatus=2
+set wildmenu
+set hlsearch
+set mouse=a
+set splitright
+
+set tabstop=4 shiftwidth=4 softtabstop=4
+set expandtab autoindent
+
+set background=dark
+silent! colorscheme desert
+
+augroup kiss
+  autocmd!
+  autocmd FileType yaml setlocal ts=2 sts=2 sw=2
+augroup END
